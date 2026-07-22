@@ -19,6 +19,9 @@ const AI_TELLS = [
   "in conclusion", "it's worth noting", "it's important to note",
   "delve", "leverage", "utilize", "in today's world", "i'd be happy",
   "as an ai", "i'd be glad", "rest assured", "indeed",
+  "straightforward", "crucial", "game-changer", "boundaries",
+  "tapestry", "nuanced", "multifaceted", "embark", "foster",
+  "landscape", "paradigm", "groundbreaking", "revolutionary", " — ",
 ];
 
 const SAMPLE_TEXT = `Certainly! I'd be happy to help you understand the key concepts of effective communication. It's worth noting that in today's fast-paced world, the ability to convey ideas clearly is more important than ever. Moreover, leveraging proper communication strategies can significantly enhance your professional relationships. Furthermore, it's important to note that active listening plays a crucial role in this process. In conclusion, by implementing these methodologies, you can achieve optimal outcomes in both personal and professional contexts.`;
@@ -41,7 +44,11 @@ Transformations to apply:
 - Remove AI openers: "Certainly!", "Of course!", "Absolutely!", "I'd be happy to", "I'd be glad to", "As an AI"
 - Remove filler transitions: "Moreover,", "Furthermore,", "In conclusion,", "It's worth noting that", "It's important to note that", "Rest assured that", "Indeed,"
 - Kill clichés: "in today's fast-paced world", "in today's digital age", "at the end of the day", "it goes without saying"
-- Replace robotic words: "utilize" → "use", "leverage" → simpler word, "implement" → "do/build/set up", "facilitate" → "help", "endeavor" → "try"
+- Replace robotic words: "utilize" → "use", "leverage" → simpler word, "implement" → "do/build/set up", "facilitate" → "help", "endeavor" → "try", "straightforward" → "simple/easy/clear", "crucial" → "important/key", "game-changer" → describe why it matters instead
+- Em dashes (—) are a strong AI tell — replace them with commas, periods, or rewrite the sentence. Use a regular hyphen (-) only where grammatically needed.
+- Avoid starting multiple sentences with "I". Vary sentence subjects.
+- Don't mirror the user's phrasing back at them at the start of the response.
+- Replace overused AI words: "boundaries", "delve", "tapestry", "nuanced", "multifaceted", "embark", "foster", "landscape", "paradigm", "groundbreaking", "revolutionary"
 - Break up very long sentences. Mix short, punchy ones with longer flowing ones.
 - Add natural contractions where they fit: it's, don't, you'll, we've, they're, can't
 - Convert bullet-heavy lists to flowing prose when it reads better
